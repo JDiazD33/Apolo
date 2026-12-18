@@ -1,0 +1,104 @@
+// !$*UTF8*$!
+{
+    archiveVersion = 1;
+    classes = {};
+    objectVersion = 77;
+    objects = {
+        110000000000000000000001 = {
+            isa = PBXProject;
+            attributes = { BuildIndependentTargetsInParallel = 1; LastUpgradeCheck = 2600; };
+            buildConfigurationList = 11000000000000000000000A;
+            developmentRegion = es;
+            knownRegions = (es, Base);
+            mainGroup = 110000000000000000000002;
+            preferredProjectObjectVersion = 77;
+            productRefGroup = 110000000000000000000004;
+            projectDirPath = "";
+            projectRoot = "";
+            targets = (110000000000000000000005);
+        };
+        110000000000000000000002 = {
+            isa = PBXGroup;
+            children = (110000000000000000000003, 110000000000000000000004);
+            sourceTree = "<group>";
+        };
+        110000000000000000000003 = {
+            isa = PBXFileSystemSynchronizedRootGroup;
+            path = Sources/Apolo;
+            sourceTree = "<group>";
+        };
+        110000000000000000000004 = {
+            isa = PBXGroup;
+            children = (110000000000000000000006);
+            name = Products;
+            sourceTree = "<group>";
+        };
+        110000000000000000000005 = {
+            isa = PBXNativeTarget;
+            buildConfigurationList = 11000000000000000000000B;
+            buildPhases = (110000000000000000000007,110000000000000000000008,110000000000000000000009);
+            buildRules = ();
+            dependencies = ();
+            fileSystemSynchronizedGroups = (110000000000000000000003);
+            name = Apolo;
+            productName = Apolo;
+            productReference = 110000000000000000000006;
+            productType = "com.apple.product-type.application";
+        };
+        110000000000000000000006 = {
+            isa = PBXFileReference;
+            explicitFileType = wrapper.application;
+            includeInIndex = 0;
+            path = Apolo.app;
+            sourceTree = BUILT_PRODUCTS_DIR;
+        };
+        110000000000000000000007 = {isa = PBXSourcesBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
+        110000000000000000000008 = {isa = PBXFrameworksBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
+        110000000000000000000009 = {isa = PBXResourcesBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
+        11000000000000000000000A = {isa = XCConfigurationList; buildConfigurations = (11000000000000000000000C, 11000000000000000000000D); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+        11000000000000000000000B = {isa = XCConfigurationList; buildConfigurations = (11000000000000000000000E, 11000000000000000000000F); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+        11000000000000000000000C = {isa = XCBuildConfiguration; buildSettings = { SWIFT_OPTIMIZATION_LEVEL = "-Onone"; DEBUG_INFORMATION_FORMAT = dwarf; ONLY_ACTIVE_ARCH = YES; SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG; ALWAYS_SEARCH_USER_PATHS = NO; SDKROOT = macosx; }; name = Debug; };
+        11000000000000000000000D = {isa = XCBuildConfiguration; buildSettings = { SWIFT_COMPILATION_MODE = wholemodule; SWIFT_OPTIMIZATION_LEVEL = "-O"; DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym"; ALWAYS_SEARCH_USER_PATHS = NO; SDKROOT = macosx; }; name = Release; };
+        11000000000000000000000E = {isa = XCBuildConfiguration; buildSettings = {
+            CODE_SIGN_IDENTITY = "-";
+            CODE_SIGN_STYLE = Manual;
+            ENABLE_APP_SANDBOX = NO;
+            ENABLE_HARDENED_RUNTIME = YES;
+            GENERATE_INFOPLIST_FILE = YES;
+            INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.utilities";
+            INFOPLIST_KEY_NSDocumentsFolderUsageDescription = "Apolo mide los archivos y las subcarpetas de Documentos cuando inicias un análisis.";
+            INFOPLIST_KEY_NSDownloadsFolderUsageDescription = "Apolo mide las descargas para que puedas revisarlas.";
+            INFOPLIST_KEY_NSDesktopFolderUsageDescription = "Apolo mide el espacio usado en el escritorio.";
+            INFOPLIST_KEY_NSRemovableVolumesUsageDescription = "Apolo analiza el volumen que selecciones.";
+            INFOPLIST_KEY_NSNetworkVolumesUsageDescription = "Apolo analiza las carpetas de red que selecciones.";
+            INFOPLIST_KEY_NSPhotoLibraryUsageDescription = "Apolo mide el tamaño de la fototeca para mostrar el uso de espacio.";
+            MACOSX_DEPLOYMENT_TARGET = 15.0;
+            MARKETING_VERSION = 1.2;
+            CURRENT_PROJECT_VERSION = 4;
+            PRODUCT_BUNDLE_IDENTIFIER = pe.jdiazd33.Apolo;
+            PRODUCT_NAME = Apolo;
+            SWIFT_VERSION = 6.0;
+        }; name = Debug; };
+        11000000000000000000000F = {isa = XCBuildConfiguration; buildSettings = {
+            CODE_SIGN_IDENTITY = "-";
+            CODE_SIGN_STYLE = Manual;
+            ENABLE_APP_SANDBOX = NO;
+            ENABLE_HARDENED_RUNTIME = YES;
+            GENERATE_INFOPLIST_FILE = YES;
+            INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.utilities";
+            INFOPLIST_KEY_NSDocumentsFolderUsageDescription = "Apolo mide los archivos y las subcarpetas de Documentos cuando inicias un análisis.";
+            INFOPLIST_KEY_NSDownloadsFolderUsageDescription = "Apolo mide las descargas para que puedas revisarlas.";
+            INFOPLIST_KEY_NSDesktopFolderUsageDescription = "Apolo mide el espacio usado en el escritorio.";
+            INFOPLIST_KEY_NSRemovableVolumesUsageDescription = "Apolo analiza el volumen que selecciones.";
+            INFOPLIST_KEY_NSNetworkVolumesUsageDescription = "Apolo analiza las carpetas de red que selecciones.";
+            INFOPLIST_KEY_NSPhotoLibraryUsageDescription = "Apolo mide el tamaño de la fototeca para mostrar el uso de espacio.";
+            MACOSX_DEPLOYMENT_TARGET = 15.0;
+            MARKETING_VERSION = 1.2;
+            CURRENT_PROJECT_VERSION = 4;
+            PRODUCT_BUNDLE_IDENTIFIER = pe.jdiazd33.Apolo;
+            PRODUCT_NAME = Apolo;
+            SWIFT_VERSION = 6.0;
+        }; name = Release; };
+    };
+    rootObject = 110000000000000000000001;
+}
